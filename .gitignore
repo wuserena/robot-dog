@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# Isaac Lab / training outputs
+logs/
+results/
+*.pt
+*.pth
+*.onnx
+*.mp4
+*.avi
+
+# Local/editor files
+.DS_Store
+.vscode/
+.idea/
+
